@@ -1,0 +1,16 @@
+.calc{
+       margin-left: 155px;
+}
+#screen{
+    width: 80px;
+    height: 40px;
+    margin-left: 36px;
+    margin-top: 30px;
+    pointer-events: none;
+}
+.btn{
+    width: 60px;
+    height: 45px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
